@@ -1,0 +1,113 @@
+header,
+footer {
+    height: 82px;
+    background-color: #000000;
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 40px;
+    align-items: center;
+}
+
+.logo img {
+    width: 130px;
+    height: 75px;
+}
+
+.right {
+    display: flex;
+    color: white;
+    align-items: center;
+    gap: 20px;
+}
+
+.right img[src="./language.png"] {
+    width: 30px;
+    height: 30px;
+}
+
+.right img[src="./Polygon.png"] {
+    height: 10px;
+    width: 10px;
+}
+
+h3 {
+    background-color: #222222;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+h3:hover {
+    background-color: #FF0000;
+}
+
+nav {
+    height: 44px;
+    background-color: #222222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    color: white;
+    list-style: none;
+}
+
+li a {
+    text-decoration: none;
+    color: white;
+}
+
+main {
+    height: 100vh;
+    background-image: linear-gradient( to bottom, red, black)
+
+    
+}
+
+.Game {
+    background-color: #ff100478;
+    color: white;
+    width: 966px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 64px;
+    text-align: center;
+    margin: auto;
+    padding-top:31px ;
+    padding-bottom: 31px;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-top: 35px;
+}
+
+.links {
+   
+    display: flex;
+    gap: 64px;
+
+}
+
+
+
+.PC {
+    margin: auto;
+    margin-top: 349px;
+    text-align: center;
+    padding-top: 20px;
+    width: 966px;
+    background-color: black;
+} 
+.PC a {
+    text-decoration: none;
+    color: white;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 64px;
+}
+
+.links .PC:hover {
+    background-color: red;
+}
+
+.PC a:hover {
+    color: black;
+}
